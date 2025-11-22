@@ -1,0 +1,15 @@
+{
+  "name": "Travel Tourism Settings",
+  "doctype": "DocType",
+  "module": "Travel And Tourism",
+  "custom": 0,
+  "is_single": 1,
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1}
+  ],
+  "fields": [
+    {"label": "Default Company", "fieldname": "default_company", "fieldtype": "Link", "options": "Company"},
+    {"label": "Default Currency", "fieldname": "default_currency", "fieldtype": "Link", "options": "Currency"},
+    {"label": "Default Cost Center", "fieldname": "default_cost_center", "fieldtype": "Link", "options": "Cost Center"}
+  ]
+}

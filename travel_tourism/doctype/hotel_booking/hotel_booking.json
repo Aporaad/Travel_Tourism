@@ -1,0 +1,21 @@
+{
+ "doctype": "DocType",
+ "name": "Hotel Booking",
+ "module": "Travel And Tourism",
+ "autoname": "HTL-.#####",
+ "field_order": ["posting_date","title","status","customer","company","description"],
+ "fields": [
+  {"fieldname":"posting_date","label":"Posting Date","fieldtype":"Date","default":"Today"},
+  {"fieldname":"title","label":"Title","fieldtype":"Data"},
+  {"fieldname":"status","label":"Status","fieldtype":"Select","options":"Draft\nIn Progress\nCompleted\nCancelled","default":"Draft"},
+  {"fieldname":"customer","label":"Customer","fieldtype":"Link","options":"Customer"},
+  {"fieldname":"company","label":"Company","fieldtype":"Link","options":"Company"},
+  {"fieldname":"description","label":"Description","fieldtype":"Small Text"}
+ ],
+ "istable": 0,
+ "issingle": 0,
+ "has_web_view": 0,
+ "is_submittable": 1,
+ "workflow_state_field": "status",
+ "permissions": [{"role":"System Manager","create":1,"read":1,"write":1,"submit":1,"cancel":1,"amend":1}]
+}

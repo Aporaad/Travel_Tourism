@@ -1,0 +1,22 @@
+{
+  "name": "Hajj & Umrah",
+  "doctype": "DocType",
+  "module": "Travel And Tourism",
+  "custom": 0,
+  "autoname": "HJU-.#####",
+  "is_submittable": 1,
+  "workflow_state_field": "status",
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "submit": 1, "cancel": 1, "amend": 1}
+  ],
+  "fields": [
+    {"label": "Posting Date", "fieldname": "posting_date", "fieldtype": "Date", "default": "Today", "reqd": 1},
+    {"label": "Title", "fieldname": "title", "fieldtype": "Data", "reqd": 1},
+    {"label": "Status", "fieldname": "status", "fieldtype": "Select", "options": "Draft\nIn Progress\nCompleted\nCancelled", "default": "Draft"},
+    {"label": "Customer", "fieldname": "customer", "fieldtype": "Link", "options": "Customer"},
+    {"label": "Company", "fieldname": "company", "fieldtype": "Link", "options": "Company"},
+    {"label": "Package Type", "fieldname": "package_type", "fieldtype": "Select", "options": "Hajj\nUmrah"},
+    {"label": "Description", "fieldname": "description", "fieldtype": "Text"}
+  ],
+  "allow_import": 1
+}

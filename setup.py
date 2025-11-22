@@ -1,0 +1,2 @@
+from setuptools import setup, find_packages
+setup(name="travel_tourism",version="0.0.1",description="Travel & Tourism Management app for Frappe/ERPNext",author="Travel Co",author_email="dev@example.com",packages=find_packages(),include_package_data=True,install_requires=["frappe"])

@@ -1,0 +1,16 @@
+{
+  "name": "Our Services and Designs",
+  "doctype": "DocType",
+  "module": "Travel And Tourism",
+  "custom": 0,
+  "autoname": "SRV-.#####",
+  "is_submittable": 0,
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1}
+  ],
+  "fields": [
+    {"label": "Title", "fieldname": "title", "fieldtype": "Data", "reqd": 1},
+    {"label": "Content", "fieldname": "content", "fieldtype": "Text Editor"}
+  ],
+  "allow_import": 1
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Temporary Offer",
+  "doctype": "DocType",
+  "module": "Travel And Tourism",
+  "custom": 0,
+  "autoname": "OFF-.#####",
+  "is_submittable": 1,
+  "workflow_state_field": "status",
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "submit": 1, "cancel": 1, "amend": 1}
+  ],
+  "fields": [
+    {"label": "Title", "fieldname": "title", "fieldtype": "Data", "reqd": 1},
+    {"label": "Status", "fieldname": "status", "fieldtype": "Select", "options": "Draft\nActive\nExpired\nCancelled", "default": "Draft"},
+    {"label": "Start Date", "fieldname": "start_date", "fieldtype": "Date", "reqd": 1},
+    {"label": "End Date", "fieldname": "end_date", "fieldtype": "Date", "reqd": 1},
+    {"label": "Discount (%)", "fieldname": "discount_percent", "fieldtype": "Percent"},
+    {"label": "Description", "fieldname": "description", "fieldtype": "Text"}
+  ],
+  "allow_import": 1
+}

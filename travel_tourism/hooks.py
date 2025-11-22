@@ -1,0 +1,6 @@
+app_name = "travel_tourism"
+app_title = "Travel & Tourism"
+app_publisher = "Travel Co"
+app_description = "Travel & Tourism Management"
+app_email = "dev@example.com"
+app_license = "MIT"

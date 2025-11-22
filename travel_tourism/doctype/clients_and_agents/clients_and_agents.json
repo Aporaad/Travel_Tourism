@@ -1,0 +1,20 @@
+{
+  "name": "Clients and Agents",
+  "doctype": "DocType",
+  "module": "Travel And Tourism",
+  "custom": 0,
+  "autoname": "CLA-.#####",
+  "is_submittable": 0,
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1}
+  ],
+  "fields": [
+    {"label": "Name", "fieldname": "party_name", "fieldtype": "Data", "reqd": 1},
+    {"label": "Type", "fieldname": "party_type", "fieldtype": "Select", "options": "Client\nAgent", "reqd": 1},
+    {"label": "Phone", "fieldname": "phone", "fieldtype": "Data"},
+    {"label": "Email", "fieldname": "email", "fieldtype": "Data"},
+    {"label": "Address", "fieldname": "address", "fieldtype": "Small Text"},
+    {"label": "Commission Rate (%)", "fieldname": "commission_rate", "fieldtype": "Percent"}
+  ],
+  "allow_import": 1
+}
